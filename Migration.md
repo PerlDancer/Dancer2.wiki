@@ -19,3 +19,7 @@ Cannot be called anymore outside `register` or `on_plugin_import`.
 # Tests
 
 Use `Plack::Test` for tests.
+
+## Logs
+
+We cannot use `read_logs` anymore as with `Dancer2::Test`.
