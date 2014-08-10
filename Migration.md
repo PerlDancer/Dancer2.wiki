@@ -1,9 +1,18 @@
 This is the documentation which finally ends up as Dancer2::Migration POD. 
 See Github issue [#583](https://github.com/PerlDancer/Dancer2/issues/583).
 
+# Import syntax
+
+The following import tags are not valid/needed anymore:
+
+```perl
+use Dancer2 qw(:syntax);
+use Dancer2 qw(:tests);
+```
+
 # Plugins
 
-# plugin_setting
+## plugin_setting
 
 Cannot be called anymore outside `register` or `on_plugin_import`.
 
