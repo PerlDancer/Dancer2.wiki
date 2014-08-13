@@ -19,7 +19,7 @@ You can set the application name in each of your Dancer2 application modules. Di
 To set the appname directive explicitly:
 ```perl
 package myapp;
-use Dancer2 appname="Foo";
+use Dancer2 appname => "Foo";
 use myapp::admin;
 
 hook before => sub {
@@ -32,7 +32,7 @@ get '/' => sub {...};
 1;
 
 package myapp::admin;
-use Dancer2 appname="Foo";
+use Dancer2 appname => "Foo";
 
 prefix '/admin';
 get '/' => sub {...};
