@@ -34,6 +34,6 @@ This list things we need to do in the D2 eco system before we can recommend it a
 Dancer 1 replacement for the public.
 
 * Plack::Test documentation #656
-
+* Walk through documentation and amend copy&waste from Dancer1
 
 
