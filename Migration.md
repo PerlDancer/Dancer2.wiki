@@ -22,8 +22,31 @@ Otherwise each module becomes a separate Dancer2 application.
 
 # Apps
 
-Single application in Dancer1 vs application per module in Dancer2.
-Documentation?
+Dancer2 differs from Dancer1 with respect to handling modules. By default each module is a new app with its own namespace and variables.
+
+Different modules can be tied into the same app by setting the appname directive explicitly:
+```perl
+package myapp;
+use Dancer2 appname="Foo";
+use myapp::admin;
+
+hook before => sub {
+    var db => "...";
+};
+
+prefix undef;
+get '/' => sub {...};
+
+1;
+
+package myapp::admin;
+use Dancer2 appname="Foo";
+
+prefix '/admin';
+get '/' => sub {...};
+```
+
+Without the appname directive, myapp::admin would not have access to var->{db}, in fact, when accessing "/admin" the before hook would not be executed.
 
 # Plugins
 
