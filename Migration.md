@@ -10,6 +10,11 @@ use Dancer2 qw(:syntax);
 use Dancer2 qw(:tests);
 ```
 
+# Apps
+
+Single application in Dancer1 vs application per module in Dancer2.
+Documentation?
+
 # Plugins
 
 ## plugin_setting
