@@ -10,21 +10,13 @@ use Dancer2 qw(:syntax);
 use Dancer2 qw(:tests);
 ```
 
-You can set the application name in each of your Dancer2 application modules
-if you just want to split up the routes into several files:
-
-```perl
-package MyApp::Routes::Account;
-use Dancer2 appname => 'MyApp';
-```
-
-Otherwise each module becomes a separate Dancer2 application.
-
 # Apps
 
-Dancer2 differs from Dancer1 with respect to handling modules. By default each module is a new app with its own namespace and variables.
+Dancer2 differs from Dancer1 with respect to handling modules. By default each module is a separate Dancer2 application with its own namespace and variables. 
 
-Different modules can be tied into the same app by setting the appname directive explicitly:
+You can set the application name in each of your Dancer2 application modules. Different modules can be tied into the same app by setting the application name to the same value. 
+
+To set the appname directive explicitly:
 ```perl
 package myapp;
 use Dancer2 appname="Foo";
