@@ -46,6 +46,32 @@ Without the appname directive, myapp::admin would not have access to var->{db}, 
 
 Cannot be called anymore outside `register` or `on_plugin_import`.
 
+# Session Engines
+## Configuration
+
+Configuration is now passed to the constructor of the engine. For example:
+
+```
+session: "DBIC"
+engines:
+  session:
+    DBIC:
+      dsn:      "DBI:mysql:database=testing;host=127.0.0.1;port=3306" # DBI Data Source Name
+      schema_class:    "Interchange6::Schema"  # DBIx::Class schema
+```
+
+You need to add the following attributes to your engine class:
+
+```perl
+has dsn => (
+    is => 'ro',
+);
+
+has schema_class => (
+    is => 'ro',
+);
+```
+
 # Tests
 
 Use `Plack::Test` for tests.
