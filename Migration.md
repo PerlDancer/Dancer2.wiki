@@ -40,6 +40,10 @@ get '/' => sub {...};
 
 Without the appname directive, myapp::admin would not have access to var->{db}, in fact, when accessing "/admin" the before hook would not be executed.
 
+# Hooks
+
+`before` hooks will be called for files in public folder as well (see #664).
+
 # Plugins
 
 ## plugin_setting
