@@ -28,6 +28,12 @@ There had been a few changes in plugins, and there might be even more plugin arc
 
 By the time the Advent Calendar rolls around, we should have the patch of responding with a raw PSGI response in Dancer2. Having a short article about it would be useful.
 
+### Writing PSGI tests for Dancer applications
+
+We've switched internally to use Plack::Test for testing. Many people are not aware of it, how it works, and how to use it. Yanick already wrote a post here: http://techblog.babyl.ca/entry/testing-dancer.
+
+We could write the comparison thing (or cross-post it?) or we could write a more explicit "here is how to test with Plack::Test". Alternatively, we can have a series that shows each various way as its own post.
+
 ### Github teams: Plugins Maintainers
 
 A short article about the existing Github teams. We currently only have two public ones: Advent Calendar and Plugins Maintainers. If we have more teams, we can do about the Github teams themselves. Otherwise, we can do a short article about the new Plugins Maintainers group.
