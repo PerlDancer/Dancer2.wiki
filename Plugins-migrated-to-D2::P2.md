@@ -4,6 +4,7 @@
   (fork from ironcamel's original)
 * https://github.com/interchange/Dancer-Plugin-DataTransposeValidator/tree/plugins-yanick
   (distro includes D1 and D2 plugins)
+* [D2P::Adapter](https://github.com/PerlDancer/dancer2-plugin-adapter/tree/d2p2)
 
 Plugins people asked for:
 
