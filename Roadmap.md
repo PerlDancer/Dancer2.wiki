@@ -1,4 +1,4 @@
-# Goal
+# Dancer2 Roadmap
 ## Mission
 Dancer2 provides a flexible and lightweight framework for a web application which can be customised using plugins.
 
@@ -7,7 +7,6 @@ Dancer2 provides a flexible and lightweight framework for a web application whic
 ### Improvements - General
 * Better SPA introductory guidelines or doco
 * 
-
 
 ### Improvements - Specific
 * [Remove HEAD middleware](https://github.com/PerlDancer/Dancer2/issues/1170)
