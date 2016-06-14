@@ -14,6 +14,9 @@ Dancer2 provides a flexible and lightweight framework for a web application whic
 Middlewares are expensive. The HEAD middleware can be removed because we're already at the point where we decide on the content or not in the core.
 * [route parameters with type constraints](https://github.com/PerlDancer/Dancer2/issues/1127)
 * [Current use of Return::MultiLevel silently and unexpectedly breaks program flow](https://github.com/PerlDancer/Dancer2/issues/1125)
+* [Command line improvements](https://github.com/PerlDancer/Dancer2/issues/1111)
+* [Move away from `HTTP::Body`](https://github.com/PerlDancer/Dancer2/issues/1090)
+* [Update plugins from old plugin system to new plugin system](https://github.com/PerlDancer/Dancer2/issues/1078)
 
 ### Doco
 * [Develop  the official PerlDancer Book.](https://github.com/PerlDancer/perldancer-book)
