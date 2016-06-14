@@ -1,24 +1,28 @@
-Some goals for the next few months:
+# Goal
+## Mission
+Dancer2 provides a flexible and lightweight framework for a web application which can be customised using plugins.
 
-Improvements - General
+## Some goals for the next few months:
+
+### Improvements - General
 * Better SPA introductory guidelines or doco
 * 
 
 
-Improvements - Specific
+### Improvements - Specific
 * [Remove HEAD middleware](https://github.com/PerlDancer/Dancer2/issues/1170)
 Middlewares are expensive. The HEAD middleware can be removed because we're already at the point where we decide on the content or not in the core.
 * [route parameters with type constraints](https://github.com/PerlDancer/Dancer2/issues/1127)
 * [Current use of Return::MultiLevel silently and unexpectedly breaks program flow](https://github.com/PerlDancer/Dancer2/issues/1125)
 
-Doco
+### Doco
 * [Develop  the official PerlDancer Book.](https://github.com/PerlDancer/perldancer-book)
 * Distil some of the great info from the [2015 Conference](https://www.perl.dance/talks/archive/2015)
 * [Add documentation for settings which don't work in the code](https://github.com/PerlDancer/Dancer2/issues/1169)
 * Answer the 'question' tagged issues by upgrading the doco
 
 
-Testing/reliability
+### Testing/reliability
 * [Make sure all Session engines work with current release](https://github.com/PerlDancer/Dancer2/issues/1181)
 * Integrate the next major [DBIX release](https://github.com/dbsrgits/dbix-class/commit/ddcc02d14) re: exception_action
 * [Current use of Return::MultiLevel silently and unexpectedly breaks program flow](https://github.com/PerlDancer/Dancer2/issues/1125)
