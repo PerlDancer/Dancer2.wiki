@@ -13,6 +13,7 @@ Middlewares are expensive. The HEAD middleware can be removed because we're alre
 
 Doco
 * [Develop  the official PerlDancer Book.](https://github.com/PerlDancer/perldancer-book)
+* Distil some of the great info from the [2015 Conference](https://www.perl.dance/talks/archive/2015)
 * [Add documentation for settings which don't work in the code](https://github.com/PerlDancer/Dancer2/issues/1169)
 * Answer the 'question' tagged issues by upgrading the doco
 
