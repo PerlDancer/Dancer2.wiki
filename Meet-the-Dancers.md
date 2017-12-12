@@ -19,3 +19,6 @@ Dancer2 is an artistic expression of its developers and contributors. This page 
 * [Interview](https://www.youtube.com/watch?v=FRWaO2GpA7g) about his involvement with Perl5. [(Show notes).](https://code-maven.com/cmos-2-sawyer-perl5)
 * [Blog](http://blogs.perl.org/users/sawyer_x/)
 * [Twitter](https://twitter.com/PerlSawyer)
+
+## Stefan Hornburg, Dancer2 Contributor
+* [Presentation](https://www.youtube.com/watch?v=nxHxJ7h-cfg) on Dancer and DBIx::Class
