@@ -5,4 +5,4 @@ If you use the vim text editor and its subroutine folding feature, you may notic
 
 `let g:perl_fold_anonymous_subs = 1`
 
-Be sure to reload any open files to make the change take effect: `source <path_to_.vimrc>`
+Be sure to reload any open files in vim to make the change take effect: `:source <path_to_.vimrc>`
