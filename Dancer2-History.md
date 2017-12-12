@@ -1,7 +1,7 @@
 Significant events in the Dancer2 project
 
 ## 2009-07-27
-[Alexis Sukrieh](https://github.com/sukria?tab=repositories), inspired by Ruby's [Sinatra](http://sinatrarb.com/), makes initial release of the original Dancer framework.
+[Alexis Sukrieh](https://github.com/sukria?tab=repositories), inspired by Ruby's [Sinatra](http://sinatrarb.com/), makes initial release of the original Dancer framework, version 0.099.
 
 ## 2011-04
 Dancer rewritten from scratch. Dancer2 is born.
