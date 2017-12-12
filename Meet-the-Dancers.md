@@ -22,3 +22,4 @@ Dancer2 is an artistic expression of its developers and contributors. This page 
 
 ## Stefan Hornburg, Dancer2 Contributor
 * [Presentation](https://www.youtube.com/watch?v=nxHxJ7h-cfg) on Dancer and DBIx::Class
+* [Blog](http://blogs.perl.org/users/racke/)
