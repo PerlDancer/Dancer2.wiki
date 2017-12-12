@@ -13,4 +13,7 @@ Dancer rewritten from scratch. Dancer2 is born.
 New [Dancer website](https://web.archive.org/web/20100310055212/http://perldancer.org/) launched. 
 
 ## 2011-08-14
-Sukrieh makes first commit to Dancer2 project to GitHub. 
+Sukrieh makes first commit to Dancer2 project to GitHub.
+
+## 2011-08
+It is determined Moo will provide the foundation for Dancer2.
