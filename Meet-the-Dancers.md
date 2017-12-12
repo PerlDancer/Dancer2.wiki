@@ -1,0 +1,16 @@
+Dancer2 is an artistic expression of its developers and contributors. This page will help introduce you to some of the Dancers in our troupe.
+
+## Alexis Sukrieh, Dancer/Dancer2 founder
+* [Presentation](https://www.youtube.com/watch?v=TM-HlK4Auk4) on how Dancer2 came to be.
+* [Blog](http://sukria.net/)
+* [Twitter](https://twitter.com/sukria)
+
+## Jason Crome, Dancer2 Contributor
+* [Interview](https://www.youtube.com/watch?v=uVCpubfC9L4&t=5s) about the Dancer2 project ([https://code-maven.com/cmos-1-jason-crome-perl-dancer2](show notes)).
+* [Blog](http://blogs.perl.org/users/jason_a_crome/)
+* [Twitter](https://twitter.com/cromedome)
+
+## Sawyer X, Dancer2 Lead Developer
+* [Interview](https://www.youtube.com/watch?v=FRWaO2GpA7g) about his involvement with Perl5 ([https://code-maven.com/cmos-2-sawyer-perl5](show notes)).
+* [Blog](http://blogs.perl.org/users/sawyer_x/)
+* [Twitter](https://twitter.com/PerlSawyer)
