@@ -5,6 +5,10 @@ Dancer2 is an artistic expression of its developers and contributors. This page 
 * [Blog](http://sukria.net/)
 * [Twitter](https://twitter.com/sukria)
 
+## Franck Cuny, Dancer/Dancer2 Contributor
+* [GitHub Blog](https://github.com/fcuny/articles)
+* [CPAN Modules](https://metacpan.org/author/FRANCKC)
+
 ## Jason Crome, Dancer2 Contributor
 * [Interview](https://www.youtube.com/watch?v=uVCpubfC9L4&t=5s) about the Dancer2 project. [(Show notes).
 ](https://code-maven.com/cmos-1-jason-crome-perl-dancer2)
