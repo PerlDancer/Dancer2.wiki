@@ -5,6 +5,10 @@ Dancer2 is an artistic expression of its developers and contributors. This page 
 * [Blog](http://sukria.net/)
 * [Twitter](https://twitter.com/sukria)
 
+## David Precious, Dancer2 Contributor, Dancer1 Maintainer
+* [Blog](http://www.preshweb.co.uk/)
+* [Twitter](https://twitter.com/bigpresh
+
 ## Franck Cuny, Dancer/Dancer2 Contributor
 * [GitHub Blog](https://github.com/fcuny/articles)
 * [CPAN Modules](https://metacpan.org/author/FRANCKC)
