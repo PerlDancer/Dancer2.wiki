@@ -17,3 +17,6 @@ Sukrieh makes first commit to Dancer2 project to GitHub.
 
 ## 2011-08
 It is determined that [Moo](https://metacpan.org/pod/Moo), a package for developing object-oriented Perl code, will provide the foundation for Dancer2.
+
+## 2016-09-20->22
+[Perl Dancer 2016 conference](https://www.perl.dance/) held in Vienna, Austria.
