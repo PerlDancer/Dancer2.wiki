@@ -7,7 +7,7 @@ Dancer2 is an artistic expression of its developers and contributors. This page 
 
 ## David Precious, Dancer2 Contributor, Dancer1 Maintainer
 * [Blog](http://www.preshweb.co.uk/)
-* [Twitter](https://twitter.com/bigpresh
+* [Twitter](https://twitter.com/bigpresh)
 
 ## Franck Cuny, Dancer/Dancer2 Contributor
 * [GitHub Blog](https://github.com/fcuny/articles)
