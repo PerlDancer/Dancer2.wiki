@@ -78,17 +78,8 @@ has schema_class => (
 
 # Tests
 
-Use `Plack::Test` for tests.
+Use `Plack::Test`, `Test::WWW::Mechanize`, or `Test::WWW::Mechanize::PSGI` for tests.
 
 ## Logs
 
 We cannot use `read_logs` anymore as with `Dancer2::Test`.
-
-# TODO list 
-This list things we need to do in the D2 eco system before we can recommend it as 
-Dancer 1 replacement for the public.
-
-* Plack::Test documentation #656
-* Walk through documentation and amend copy&waste from Dancer1
-
-
