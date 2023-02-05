@@ -7,6 +7,13 @@ Want to help the Dancer community, but not sure where to start? Here's a curated
 * CDN (see [Dancer::Plugin::CDN](https://metacpan.org/pod/Dancer::Plugin::CDN))
 * WebDAV (see [Dancer::Plugin::WebDAV](https://metacpan.org/pod/Dancer::Plugin::WebDAV))
 * Statsd (see [Dancer-Plugin-StatsD-0.0001](https://metacpan.org/dist/Dancer-Plugin-StatsD))
+* SMS (see [Dancer::Plugin::SMS](https://metacpan.org/pod/Dancer::Plugin::SMS))
+* PSGI logger (see [Dancer::Logger::PSGI](https://metacpan.org/pod/Dancer::Logger::PSGI))
+* Piwik (see [Dancer::Plugin::Piwik](https://metacpan.org/pod/Dancer::Plugin::Piwik))
+* NYTProf (see [Dancer::Plugin::NYTProf](https://metacpan.org/pod/Dancer::Plugin::NYTProf))
+* IRC (see [Dancer::Plugin::IRCNotice](https://metacpan.org/pod/Dancer::Plugin::IRCNotice))
+* Thumbnail generation ([Dancer::Plugin::Thumbnail](https://metacpan.org/pod/Dancer::Plugin::Thumbnail))
+* Window sessions (see [Dancer::Plugin::WindowSession](https://metacpan.org/pod/Dancer::Plugin::WindowSession))
 
 SaaS/3rd Party Integrations (via plugins):
 * Logz.io
@@ -20,6 +27,7 @@ SaaS/3rd Party Integrations (via plugins):
 * Twilio/SMS
 * Gravatar
 * Disqus
+* Google Authenticator support (see [Dancer::Auth::GoogleAuthenticator](https://metacpan.org/pod/Dancer::Auth::GoogleAuthenticator))
 
 Better OpenAPI integration would be amazing.
 
