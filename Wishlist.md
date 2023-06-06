@@ -14,7 +14,7 @@ Want to help the Dancer community, but not sure where to start? Here's a curated
 * IRC (see [Dancer::Plugin::IRCNotice](https://metacpan.org/pod/Dancer::Plugin::IRCNotice))
 * Thumbnail generation ([Dancer::Plugin::Thumbnail](https://metacpan.org/pod/Dancer::Plugin::Thumbnail))
 * Window sessions (see [Dancer::Plugin::WindowSession](https://metacpan.org/pod/Dancer::Plugin::WindowSession))
-* 'host' predicate/route decorator for NamedVirtualHosting (one dancer2 for multiple sites) get '/' => host 'my.host.com' => sub {};
+* 'host' predicate/route decorator for NamedVirtualHosting (one dancer2 for multiple sites) get '/' => host 'my.host.com' => sub {"Hello from my.host.com root"};
 
 SaaS/3rd Party Integrations (via plugins):
 * Logz.io
